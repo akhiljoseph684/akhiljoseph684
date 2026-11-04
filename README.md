@@ -13,14 +13,14 @@ Building modern, scalable and user-friendly web applications.
 
 ---
 
-### About Me
+## About Me
 
 - Full Stack Developer passionate about web development.
-- Currently exploring Next.js, TypeScript and Docker.
+- Currently exploring Next.js, TypeScript, Docker and System Design.
 - Interested in backend development and scalable applications.
 - Always learning and building real-world projects.
 
-### Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -28,7 +28,7 @@ Building modern, scalable and user-friendly web applications.
 
 </div>
 
-### Featured Projects
+## Featured Projects
 
 | Project | Description |
 |---|---|
@@ -37,7 +37,7 @@ Building modern, scalable and user-friendly web applications.
 | Smart Buy | Gadget E-commerce Application |
 | Card Time | Real-Time Multiplayer Card Game |
 
-### GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -45,7 +45,9 @@ Building modern, scalable and user-friendly web applications.
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhiljoseph684&layout=compact&theme=github_dark&hide_border=true" />
 
-<img width="95%" src="https://streak-stats.demolab.com?user=akhiljoseph684&theme=github-dark-blue&hide_border=true" />
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=akhiljoseph684&theme=github-dark-blue&hide_border=true" />
 
 </div>
 
