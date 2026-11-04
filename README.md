@@ -1,16 +1,58 @@
-## Hi there 👋
 
-<!--
-**akhiljoseph684/akhiljoseph684** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm Akhil Joseph
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Full Stack Developer | MERN Stack Developer
+
+Building modern, scalable and user-friendly web applications.
+
+[Portfolio](https://akhiljoseph.netlify.app/) • [LinkedIn](https://www.linkedin.com/in/akhil-joseph--/) • [LeetCode](https://leetcode.com/u/akhiljoseph10/)
+
+</div>
+
+---
+
+### About Me
+
+- Full Stack Developer passionate about web development.
+- Currently exploring Next.js, TypeScript and Docker.
+- Interested in backend development and scalable applications.
+- Always learning and building real-world projects.
+
+### Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,prisma,git,github,docker" />
+
+</div>
+
+### Featured Projects
+
+| Project | Description |
+|---|---|
+| ProjectHub | Project Management SaaS |
+| CineXpress | Movie Ticket Booking Platform |
+| Smart Buy | Gadget E-commerce Application |
+| Card Time | Real-Time Multiplayer Card Game |
+
+### GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=akhiljoseph684&show_icons=true&theme=github_dark&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akhiljoseph684&layout=compact&theme=github_dark&hide_border=true" />
+
+<img width="95%" src="https://streak-stats.demolab.com?user=akhiljoseph684&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+Keep Learning. Keep Building. Keep Growing.
+
+</div>
