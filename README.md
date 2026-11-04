@@ -5,9 +5,11 @@
 
 ### Full Stack Developer | MERN Stack Developer
 
-Building modern, scalable and user-friendly web applications.
+I build modern, scalable and user-friendly web applications.
 
-[Portfolio](https://akhiljoseph.netlify.app/) • [LinkedIn](https://www.linkedin.com/in/akhil-joseph--/) • [LeetCode](https://leetcode.com/u/akhiljoseph10/)
+[Portfolio](https://akhiljoseph.netlify.app/) •
+[LinkedIn](https://www.linkedin.com/in/akhil-joseph--/) •
+[LeetCode](https://leetcode.com/u/akhiljoseph10/)
 
 </div>
 
@@ -15,27 +17,61 @@ Building modern, scalable and user-friendly web applications.
 
 ## About Me
 
-- Full Stack Developer passionate about web development.
-- Currently exploring Next.js, TypeScript, Docker and System Design.
-- Interested in backend development and scalable applications.
-- Always learning and building real-world projects.
+I'm a Full Stack Developer passionate about building real-world web applications and solving problems through technology.
 
-## Tech Stack
+- Currently working as a MERN Stack Developer Intern at Bridgeon Solutions.
+- Building full-stack applications using React.js, Next.js and Node.js.
+- Exploring Docker, System Design and scalable backend architectures.
+- Interested in clean code, performance and continuous learning.
 
-<div align="center">
+## Currently Working On
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,postgres,prisma,git,github,docker" />
+- ProjectHub – A project management SaaS application.
+- Exploring Docker and application deployment.
+- Improving backend architecture and database management.
+- Learning new technologies and building practical projects.
 
-</div>
+## Tech Stack & Tools
+
+### Frontend
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat&logo=socket.io&logoColor=white)
+
+### Database
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+
+---
 
 ## Featured Projects
 
-| Project | Description |
-|---|---|
-| ProjectHub | Project Management SaaS |
-| CineXpress | Movie Ticket Booking Platform |
-| Smart Buy | Gadget E-commerce Application |
-| Card Time | Real-Time Multiplayer Card Game |
+| Project | Description | Tech Stack |
+|---|---|---|
+| ProjectHub | Project Management SaaS | Next.js, TypeScript, PostgreSQL |
+| CineXpress | Movie Ticket Booking Platform | MERN, Razorpay |
+| Smart Buy | Gadget E-commerce Application | MERN Stack |
+| Card Time | Real-Time Multiplayer Card Game | React, Node.js, Socket.IO |
+
+---
 
 ## GitHub Statistics
 
@@ -53,8 +89,19 @@ Building modern, scalable and user-friendly web applications.
 
 ---
 
+## Let's Connect
+
+I'm always interested in connecting with developers, collaborating on projects and exploring new opportunities.
+
+- Portfolio: https://akhiljoseph.netlify.app/
+- LinkedIn: https://www.linkedin.com/in/akhil-joseph--/
+- LeetCode: https://leetcode.com/u/akhiljoseph10/
+- Email: akhiljoseph684@gmail.com
+
+---
+
 <div align="center">
 
-Keep Learning. Keep Building. Keep Growing.
+### Keep Learning. Keep Building. Keep Growing.
 
 </div>
