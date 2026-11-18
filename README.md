@@ -40,6 +40,7 @@ I'm a Full Stack Developer passionate about building real-world web applications
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
@@ -68,7 +69,7 @@ I'm a Full Stack Developer passionate about building real-world web applications
 | Project | Description | Tech Stack |
 |---|---|---|
 | [ProjectHub](https://github.com/akhiljoseph684/project-hub) | Project Management SaaS with organization, team, project and task management | Next.js, TypeScript, PostgreSQL, Prisma |
-| [WeddingConnect](https://wed-connect-one.vercel.app/) | Wedding marketplace connecting couples with creators and vendors, featuring portfolios, bookings and online payments | MERN Stack |
+| [WeddingConnect](https://wed-connect-one.vercel.app/) | Wedding marketplace connecting couples with creators and vendors, featuring portfolios, bookings | MERN Stack |
 | [CineXpress](https://cine-xpress.vercel.app/) | Movie Ticket Booking Platform with seat selection, theatre management and payment integration | MERN, Razorpay |
 | Smart Buy | Gadget E-commerce Application | MERN Stack |
 | Card Time | Real-Time Multiplayer Card Game supporting Indian Rummy and Kazhutha | React, Node.js, Socket.IO |
