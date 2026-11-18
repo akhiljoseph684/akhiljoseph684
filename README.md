@@ -27,6 +27,7 @@ I'm a Full Stack Developer passionate about building real-world web applications
 ## Currently Working On
 
 - ProjectHub – A project management SaaS application.
+- WeddingConnect – A wedding marketplace connecting couples with professional creators and vendors.
 - Exploring Docker and application deployment.
 - Improving backend architecture and database management.
 - Learning new technologies and building practical projects.
@@ -66,10 +67,11 @@ I'm a Full Stack Developer passionate about building real-world web applications
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| ProjectHub | Project Management SaaS | Next.js, TypeScript, PostgreSQL |
-| CineXpress | Movie Ticket Booking Platform | MERN, Razorpay |
+| [ProjectHub](https://github.com/akhiljoseph684/project-hub) | Project Management SaaS with organization, team, project and task management | Next.js, TypeScript, PostgreSQL, Prisma |
+| [WeddingConnect](https://wed-connect-one.vercel.app/) | Wedding marketplace connecting couples with creators and vendors, featuring portfolios, bookings and online payments | MERN Stack |
+| [CineXpress](https://cine-xpress.vercel.app/) | Movie Ticket Booking Platform with seat selection, theatre management and payment integration | MERN, Razorpay |
 | Smart Buy | Gadget E-commerce Application | MERN Stack |
-| Card Time | Real-Time Multiplayer Card Game | React, Node.js, Socket.IO |
+| Card Time | Real-Time Multiplayer Card Game supporting Indian Rummy and Kazhutha | React, Node.js, Socket.IO |
 
 ---
 
