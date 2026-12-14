@@ -69,12 +69,13 @@ I'm a Full Stack Developer passionate about building real-world web applications
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| [ProjectHub](https://github.com/akhiljoseph684/project-hub) | Project Management SaaS with organization, team, project and task management | Next.js, TypeScript, PostgreSQL, Prisma |
-| [New Leaf Interiors](https://newleaf-interior.in) | Freelance interior design business website with dynamic galleries, admin dashboard, enquiry management and SEO optimization | Next.js, TypeScript, Node.js, Express.js, MongoDB, AWS, Cloudinary |
-| [WeddingConnect](https://wed-connect-one.vercel.app/) | Wedding marketplace connecting couples with creators and vendors, featuring portfolios and bookings | MERN Stack |
-| [CineXpress](https://cine-xpress.vercel.app/) | Movie Ticket Booking Platform with seat selection, theatre management and payment integration | MERN, Razorpay |
-| [Card Time](https://card-time-three.vercel.app/) | Real-Time Multiplayer Card Game supporting Indian Rummy and Kazhutha | React, Node.js, Socket.IO |
-| Smart Buy | Gadget E-commerce Application | MERN Stack |
+| [Wellnex Medical Center](https://wellnexmedicalcenter.in/) | Freelance healthcare website featuring medical services, doctor profiles and patient-focused information. | Angular |
+| [NewLeaf Interiors](https://newleaf-interior.in) | Freelance interior design website with dynamic galleries, admin dashboard, enquiry management and SEO optimization. | Next.js, TypeScript, Node.js, Express.js, MongoDB, AWS, Cloudinary |
+| [ProjectHub](https://github.com/akhiljoseph684/project-hub) | Project Management SaaS with organization, team, project and task management. | Next.js, TypeScript, PostgreSQL, Prisma |
+| [WeddingConnect](https://wed-connect-one.vercel.app/) | Wedding marketplace connecting couples with creators and vendors, featuring portfolios and bookings. | MERN Stack |
+| [CineXpress](https://cine-xpress.vercel.app/) | Movie Ticket Booking Platform with seat selection, theatre management and payment integration. | MERN, Razorpay |
+| [Card Time](https://card-time-three.vercel.app/) | Real-Time Multiplayer Card Game supporting Indian Rummy and Kazhutha. | React, Node.js, Socket.IO |
+| Smart Buy | Gadget E-commerce Application. | MERN Stack |
 
 
 ---
